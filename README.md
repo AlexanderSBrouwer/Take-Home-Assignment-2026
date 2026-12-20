@@ -6,7 +6,8 @@ We created two graphics for voxel activation, one anatomical and one histogram. 
 Read me --> this file\
 Anatomical --> This is where the anatomical data is stored, we use this as the background in the voxel activation graphic\
 Emotion regulation --> This is where the fMRI activity is stored and we use if for both graphics\
-Take home Assignment --> The python notebook that is our code for the project\\
+Take home Assignment --> The python notebook that is our code for the project\
+Pull Request --> Screenshot of pull request
 
 The python packages used were: \
 Os\
